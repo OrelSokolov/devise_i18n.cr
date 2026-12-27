@@ -27,7 +27,7 @@ module DeviseI18n
   # rails/locales/*.yml гема 1.16.1.
   LOCALES = begin
     h = {} of String => String
-    {% for file in `find #{__DIR__}/locales -name "*.yml" | sort`.split %}
+    {% for file in run("../tools/list_locales").split('\n') %}
       {% if !file.empty? %}
         h[{{ file.gsub(/.*\//, "").gsub(/\.yml$/, "") }}] = {{ read_file(file) }}
       {% end %}
