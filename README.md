@@ -1,5 +1,7 @@
 # devise_i18n.cr
 
+[![CI](https://github.com/OrelSokolov/devise_i18n.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/devise_i18n.cr/actions/workflows/ci.yml)
+
 A Crystal port of [heartcombo/devise-i18n](https://github.com/heartcombo/devise-i18n)
 **1.16.1** — community translations for devise: 73 locales, a view
 helper and the locale generator. All dictionaries are byte-identical
